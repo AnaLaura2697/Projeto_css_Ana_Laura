@@ -1,0 +1,25 @@
+﻿
+@{
+    ViewData["Title"] = "Consultar";
+}
+
+<h1>Consultar Informações dos Veículos</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="Consultar">
+        <label>id: </label>
+        <input type="number" name="idVeiculos" />
+        <button action="submit">Consultar</button>
+    </form>
+
+</div>
+
+<p>Status: @ViewData["Message"]</p>
+<br />
+<p>Modelo: @ViewData["ModeloEncontrado"]</p>
+<p>Marca: @ViewData["MarcaEncontrada"]</p>
+<p>Ano: @ViewData["AnoEncontrado"]</p>
+<p>Preço: @ViewData["PrecoEncontrado"]</p>
+
+
